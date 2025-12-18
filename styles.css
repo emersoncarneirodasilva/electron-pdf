@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  background: #2c3e50;
+  color: white;
+}
+
+header h2 {
+  margin: 0;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 100px);
+}
+
+#drop-area {
+  border: 2px dashed #999;
+  padding: 40px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  width: 300px;
+}
+
+#drop-area.highlight {
+  border-color: #3498db;
+  background-color: #ecf6fd;
+}
+
+#drop-area button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+
+#drop-area button:hover {
+  background-color: #2980b9;
+}
+
+footer {
+  padding: 10px 20px;
+  background: #eee;
+  font-size: 14px;
+  text-align: center;
+}

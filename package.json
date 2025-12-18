@@ -1,0 +1,19 @@
+{
+  "name": "electron-pdf",
+  "version": "1.0.0",
+  "description": "Conversor de documentos para PDF e imagens",
+  "main": "main.js",
+  "scripts": {
+    "dev": "electron ."
+  },
+  "keywords": [],
+  "author": "Emerson Carneiro da Silva",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^39.2.7"
+  },
+  "dependencies": {
+    "office-to-pdf": "^4.0.0"
+  }
+}
